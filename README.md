@@ -627,5 +627,10 @@ ReactDOM.createRoot(document.getElementById("root")).render(
 ![alt text](<Screenshot 2026-12-01 154438.png>)
 <video controls src="Screen Recording 2026-12-01 154614.mp4" title="Title"></video>
 
+
+
+https://github.com/user-attachments/assets/3cfe5633-d3f6-45a7-b2cc-3954b52a3fce
+
+
 ## RESULT
 The BMI Calculator successfully takes user input for height and weight, performs the BMI calculation in real-time using React state and event handling, and displays the BMI value along with the corresponding health category.
